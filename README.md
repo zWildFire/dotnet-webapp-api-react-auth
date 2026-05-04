@@ -1,3 +1,5 @@
+![App Preview](docs/images/apppreview.png)
+
 # ForteRez — Full-Stack Web Application
 
 ## Overview
