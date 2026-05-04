@@ -1,0 +1,117 @@
+@use '../styles/variables' as *;
+
+.image-banner-container{
+  position: relative;
+  margin-top: 80px; // position the image under the navbar
+  display: flex;
+  width: 100%;
+  overflow: hidden;
+  align-items: center;
+  justify-content: center;
+  height: 600px;
+
+  @media(width <= 1110px){
+    height: 58vw; // maintain aspect ratio
+  }
+
+  img{
+    width: 100%;  // make image to fill the whole container
+    height: 100%;
+    object-fit: cover;
+  }
+
+  @media(width <= 1110px){
+    width: 100vw;  
+    height: 58vw; // Maintain aspect ratio (adjust as needed)
+    max-width: 100%; // Prevent image from exceeding container
+    max-height: 100vh; // 100vh Prevent it from getting too tall
+  }
+}
+
+.about-us-body{
+  position: relative;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: flex-start;
+  background-color: hsl(0deg 0% 94%);
+  flex-flow: row wrap;
+  margin-left: 20px;
+  margin-right: 20px;
+  padding: 80px 4%; // left-right 4% and top-bottom 80px
+  column-gap: 80px;
+
+
+  @media(width <= 1522px){
+    gap: 80px 140px;
+  }
+
+  @media(width <= 1110px){
+    gap: 40px 80px;
+    padding: 40px 4%;
+    margin-left: 0;
+    margin-right: 0;
+  }
+
+}
+
+.image-text-container{
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+
+  img{
+    width: 400px;
+    height: 400px;
+    border-radius: 16px;
+    box-shadow: 0 10px 20px rgb(0 0 0 / 20%);
+    object-fit: cover;
+
+    @media(width <= 1110px){
+      box-shadow: none;
+      border-radius: 0;
+    }
+
+    @media(width <= 916px){
+    height: 42vw;
+      object-fit: cover;
+      max-width: 100%;
+    }
+
+    @media(width <= 600px){
+      height: 70vw;
+      object-fit: cover;
+      max-width: 100%;
+    }
+
+  }
+
+  h2{
+    color: $primary-color;
+    margin-bottom: 0;
+    align-items: center;
+    text-transform: uppercase;
+    margin-top: 10px;
+    display: flex;
+
+    i{
+      font-size: 4rem;
+      color: hsl(0deg 0% 38%);
+      
+    }
+  }
+
+  p{
+    max-width: 400px;
+    font-weight: 500;
+    color: hsl(0deg 0% 38%);
+  }
+}
+
+.line {
+  height: 4px;
+  width: calc(100% - 40px);
+  background-color: $primary-color;
+  margin-left: 20px;
+  margin-right: 20px;
+}

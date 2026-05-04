@@ -1,0 +1,20 @@
+.user-management-container {
+  display: flex;
+  flex-wrap: wrap;
+  flex-direction: row;
+  justify-content: space-evenly;
+  padding: 20px 10px;
+  background-color: lightgray;
+  margin-top: 10px;
+  width: calc(100% - 20px);
+  gap: 20px;
+
+  h2{
+    color: hsl(0deg 0% 22%);
+    font-size: 1.8rem;
+    margin-bottom: 0;
+    margin-top: 0;
+    width: 100%;
+    text-align: center;
+  }
+}

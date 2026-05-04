@@ -1,0 +1,79 @@
+@use '../styles/variables' as *;
+
+.medical-analyses-filter-container{
+  display: flex;
+  flex-direction: column;         
+  width: 89%;
+  max-width: 500px;
+  min-width: none;
+  height: 380px;
+  padding: 1.5rem;
+  background: #f5f5f5;
+  border-radius: 12px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+
+.table-container {
+    width: 100%;
+    max-height: 100%;
+    overflow-y: auto;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+
+    @media(max-width: 600px) {
+      width: 380px;
+      align-self: center;
+    }
+  }
+
+  .user-table {
+    width: 100%;
+    border-collapse: collapse;
+
+    th, td {
+      padding: 0.75rem;
+      text-align: left;
+      border-bottom: 1px solid #eee;
+    }
+
+    th {
+      background-color: #f9f9f9;
+      position: sticky;
+      top: 0;
+      z-index: 1;
+    }
+
+    tr:nth-child(even) {
+      background-color: #f8f8f8;
+    }
+  }
+
+
+  h2 {
+    color: hsl(0deg 0% 22%);
+    font-size: 1.8rem;
+    align-self: center;
+    margin-bottom: 1.2rem;
+    margin-top: 0.5rem;
+  }
+
+  input {
+      outline: none;
+      width: calc(100% - 1.6em);
+      padding: 0.4em 0.8em;
+      border: 1px solid #ccc;
+      border-radius: 4px;
+      font-size: 1rem;
+      color: hsl(0deg 0% 22%);
+      margin-top: 0.4rem;
+      margin-bottom: 1rem;
+
+      &:hover {
+        border-color: #999; // Slightly darker border on hover
+      }
+
+      &:focus {
+        border-color: $border-color-input; // Green when focused
+        box-shadow: 0 0 2px $border-color-box-shadow; // Adds a glow effect
+      }
+    }
+}

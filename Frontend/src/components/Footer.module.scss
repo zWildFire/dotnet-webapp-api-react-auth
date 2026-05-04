@@ -1,0 +1,161 @@
+@use '../styles/variables' as *;
+
+.footer-container {
+  position: relative;
+  bottom: 0;
+  left: 0;
+  background-color: $primary-color;
+  color: white;
+  padding: 2rem 8%; // 8% padding left and right
+  display: flex;
+  justify-content: center; // Centers content horizontally
+
+  @media(width <= 1110px){
+    padding-bottom: 100px;
+  }
+
+  @media(width <= 900px){
+    padding-bottom: 100px;
+    padding-left: 4%;
+    padding-right: 4%;
+  }
+}
+
+.position-content {
+  display: flex;
+  justify-content: space-between; // Space out left & right sections
+  align-items: flex-start; // Align items to the top
+  max-width: 1600px; // Limits width for better layout on large screens
+  width: 100%;
+  gap: 80px;
+
+  @media(width <= 990px){
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 10px;
+
+  }
+}
+
+.left-content-container {
+  flex: 1;
+  max-width: 50%;
+  
+
+  @media(width <= 1110px){
+    max-width: 50%;
+  }
+
+  @media(width <= 990px){
+    max-width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  img{
+    width: 270px;
+    height: auto;
+    margin-bottom: 16px;
+  }
+
+  @media (width <= 768px){
+    img {
+      width: 200px;
+    }
+  }
+  
+  .logo-title {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+  }
+
+  p {
+    margin-top: 0;
+    font-size: 1rem;
+    color: hsl(0deg 0% 94%);
+  }
+
+  .social-media {
+    display: flex;
+    gap: 10px;
+    margin-top: 15px;
+    margin-left: 50px;
+
+    @media(width <= 990px){
+      margin-left: 0;
+    }
+
+    i {
+      font-size: 1.8rem;
+      color: hsl(0deg 0% 96%);
+      transition: color 0.3s;
+
+      &:hover {
+        color: hsl(0deg 0% 84%);
+      }
+    }
+  }
+}
+
+.right-content-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  flex: 2;
+  justify-content: space-between; // Space out the columns
+  max-width: 50%;
+
+  @media(width <= 1110px){
+    max-width: 50%;
+  }
+}
+
+.footer-list-links {
+  min-width: 100px;
+
+  h3 {
+    font-size: 1.2rem;
+    margin-bottom: 1rem;
+  }
+
+  ul {
+    list-style: none;
+    padding: 0;
+
+    li {
+      margin-bottom: 0.5rem;
+
+      a {
+        text-decoration: none;
+        color: #ccc;
+        transition: color 0.3s ease;
+
+        &:hover {
+          color: #fff;
+        }
+      }
+    }
+  }
+}
+
+@media (width <= 900px) {
+  .position-content {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .left-content-container, .right-content-container {
+    max-width: 100%;
+  }
+
+  .right-content-container {
+    justify-content: center;
+    gap: 2rem;
+    margin-top: 2rem;
+  }
+}

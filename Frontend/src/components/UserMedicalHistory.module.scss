@@ -1,0 +1,145 @@
+@use '../styles/variables' as *;
+
+.user-medical-history-container {
+  display: flex;
+  align-items: flex-start;
+  margin-left: 0.4rem;
+  width: 30%;
+  height: 900px;
+  min-height: 900px;
+
+  .user-medical-history {
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+    padding: 0 2rem;
+    margin-top: 80px;
+    width: 80%;
+    height: 820px;
+
+    @media(max-width: 1300px) {
+      padding-left: 1rem;
+      padding-right: 1rem;
+      width: 100%;
+    }
+
+    h1 {
+      font-size: 2rem;
+      margin-bottom: 1.5rem;
+      color: #2a4365;
+      text-align: center;
+    }
+
+    div {
+      margin-bottom: 1rem;
+      font-size: 1.1rem;
+    }
+
+    strong {
+      color: #2b6cb0;
+      margin-right: 0.5rem;
+    }
+
+    ul {
+    list-style: none;
+    padding: 0;
+    height: 600px;           // Fixed height
+    overflow-y: auto;        // Vertical scroll if needed
+    overflow-x: hidden;      // Prevent horizontal scroll
+  }
+
+  li {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 0.5rem;
+    background: #fff;
+    padding: 0.75rem;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+
+    @media (width <= 1300px) {
+      flex-direction: column; // Row layout for larger screens
+    }
+
+    span {
+      white-space: nowrap;
+    }
+
+    a {
+      text-decoration: none;
+      color: #007bff;
+      margin-right: 2rem;
+      margin-left: 1rem;
+
+      &:hover {
+        text-decoration: underline;
+      }
+    }
+
+    button {
+      background: transparent;
+      color: $error-color;
+      font-weight: bold;
+      border: none;
+
+      &:hover {
+        cursor: pointer;
+      }
+    }
+  }
+  }
+}
+
+.toggle-history-btn {
+  display: none;
+  position: fixed;
+  bottom: 1.5rem;
+  right: 1.5rem;
+  z-index: 2000;
+  padding: 0.8rem 1.5rem;
+  background: $primary-color;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.12);
+  cursor: pointer;
+  transition: background 0.2s;
+
+  &:hover {
+    background: $primary-color-hover;
+  }
+}
+
+@media (max-width: 1300px) {
+  .toggle-history-btn {
+    display: block;
+    left: 1.5rem;
+    right: auto;
+  }
+  .user-medical-history-container {
+    position: fixed;
+    top: 0;
+    left: 0; // Slide from the left
+    right: auto;
+    width: 90vw;
+    max-width: 420px;
+    height: 820px;
+    background: #fff;
+    box-shadow: 2px 0 12px rgba(0,0,0,0.15); // shadow on the right
+    transform: translateX(-100%); // Start hidden to the left
+    transition: transform 0.3s cubic-bezier(.4,0,.2,1);
+    z-index: 10;
+    overflow-y: auto;
+    border-radius: 8px;
+    margin-left: 0;
+  }
+  .user-medical-history-container.show {
+    transform: translateX(0); // Slide in
+  }
+}

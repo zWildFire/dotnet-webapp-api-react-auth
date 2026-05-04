@@ -1,0 +1,114 @@
+@use '../styles/variables' as *;
+
+.analyses-container {
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 2rem;
+  margin-top: 40px;
+
+  .title {
+    font-size: 2rem;
+    font-weight: bold;
+    margin-bottom: 1.5rem;
+    text-align: center;
+  }
+
+  .controls {
+    display: flex;
+    gap: 1rem;
+    margin-bottom: 1rem;
+
+    .search-input,
+      .sort-select {
+        flex: 1;
+        padding: 0.5rem;
+        border: 1px solid #ccc;
+        border-radius: 4px;
+        font-size: 1rem;
+        text-align: center;
+        outline: none;
+    
+        &:focus {
+          border-color: $border-color-input; // Green when focused
+          box-shadow: 0 0 2px $border-color-box-shadow; // Adds a glow effect
+        }
+    }
+  }
+
+  .letter-index {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px;
+    margin-bottom: 1rem;
+    justify-content: center;
+
+    .index-letter {
+      border: none;
+      padding: 0.3rem 0.5rem;
+      font-size: 0.9rem;
+      cursor: pointer;
+      border-radius: 4px;
+      background-color: #eee;
+      transition: background-color 0.2s ease;
+
+      &.active:hover {
+        background-color: #ccc;
+      }
+
+      &.disabled {
+        opacity: 0.4;
+        cursor: default;
+        background-color: #f4f4f4;
+      }
+    }
+  }
+
+  .no-results {
+    color: #666;
+    text-align: center;
+    margin-top: 2rem;
+    font-style: italic;
+  }
+
+  .grouped-analyses {
+    .letter-group {
+      margin-bottom: 1.5rem;
+
+      .letter-title {
+        font-weight: bold;
+        font-size: 1.25rem;
+        margin-bottom: 0.5rem;
+        border-bottom: 1px solid #ccc;
+        padding-bottom: 0.25rem;
+      }
+
+      .analyses-list {
+        list-style: none;
+        padding: 0;
+        margin: 0;
+
+        .analysis-item {
+          display: flex;
+          justify-content: space-between;
+          border: 1px solid #ddd;
+          border-radius: 4px;
+          padding: 0.75rem 1rem;
+          margin-bottom: 0.5rem;
+          box-shadow: 0 1px 3px rgb(0 0 0 / 5%);
+          background-color: #fff;
+
+          .analysis-name {
+            font-weight: 600;
+          }
+        
+          .analysis-price {
+            font-weight: bold;
+            color: $primary-color;
+            white-space: nowrap;
+          }
+
+        }
+      }
+    }
+  }
+}

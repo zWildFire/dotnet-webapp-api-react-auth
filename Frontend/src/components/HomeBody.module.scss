@@ -1,0 +1,154 @@
+@use '../styles/variables' as *;
+
+.home-body-container{
+  display: flex;
+  flex-flow: column wrap;
+  align-items: center;
+  margin-left: 20px;
+  margin-right: 20px;
+  padding-top: 120px;
+  padding-bottom: 80px;
+  background-color: hsl(0deg 0% 94%);  // background color for body
+  margin-top: 0;
+
+  @media(width <= 1110px){
+    margin-left: 0;
+    margin-right: 0;
+    padding-top: 90px;
+  }
+}
+
+.image-text-container{
+  display: flex;
+  padding-left: 20%;
+  padding-right: 20%;
+  gap: 80px;
+
+  img{
+    width: 450px;
+    height: 450px;
+    border-radius: 16px;
+    box-shadow: 0 10px 20px rgb(0 0 0 / 20%);
+
+  }
+
+  @media(width <= 1500px){
+    padding-left: 10%;
+    padding-right: 10%;
+    
+    img{
+      width: 30vw;
+      height: 30vw;
+    }
+  }
+
+  @media(width <= 1110px){
+    &:nth-child(even) {
+      flex-direction: column-reverse;
+    }
+
+    padding-left: 0;
+    padding-right: 0;
+    flex-direction: column;
+    gap: 20px;
+
+    img{
+      width: 100%;
+      height: 40vw;
+      object-fit: fill;
+      flex-wrap: nowrap;
+    }
+  }
+
+  @media(width <= 900px){
+    &:nth-child(even) {
+      flex-direction: column-reverse;
+    }
+
+    padding-left: 0;
+    padding-right: 0;
+    flex-direction: column;
+    gap: 20px;
+
+    img{
+      border-radius: 0;
+      box-shadow: none;
+      object-fit: fill;
+      width: 92%;
+      height: 50vw;
+      padding-right: 4%;
+      padding-left: 4%;
+    }
+
+  }
+
+}
+
+.image-text-container:not(:last-child){
+  margin-bottom: 100px;
+
+  @media(width <= 900px){
+    margin-bottom: 70px;
+  }
+}
+
+.text-container{
+  display: flex;
+  flex-direction: column;
+  max-width: 600px;
+
+  h2 {
+    color: $dark-text-color;
+    margin-top: 10px;
+  }
+
+  h3{
+    color: $primary-color;
+    margin-bottom: 0;
+  }
+
+  p{
+    color: hsl(0deg 0% 34%);
+  }
+
+  @media(width <= 900px){
+    max-width: unset;
+    padding-left: 4%;
+    padding-right: 4%;
+
+    h2{
+      margin-bottom: 10px;
+    }
+  }
+
+}
+
+.opposite-text-container{
+  display: flex;
+  flex-direction: column;
+  max-width: 600px;
+
+  h2 {
+    color: $dark-text-color;
+    margin-top: 10px;
+  }
+
+  h3{
+    color: $primary-color;
+    margin-bottom: 0;
+  }
+
+  p{
+    color: hsl(0deg 0% 34%);
+  }
+
+  @media(width <= 900px){
+    max-width: unset;
+    padding-left: 4%;
+    padding-right: 4%;
+
+    h2{
+      margin-bottom: 10px;
+    }
+  }
+}

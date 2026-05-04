@@ -1,0 +1,70 @@
+@use '../styles/variables' as *;
+
+.nav-container{
+  display: flex;
+  position: fixed;
+  bottom: 6px;
+  left: 0;
+  height: 50px;
+  width: calc(100% - 16px);
+  margin: 0 8px;
+  background-color: $primary-color;
+  border-radius: 16px;
+  justify-content: space-around;
+  align-items: center;
+  padding: 10px 0;
+  box-shadow: 0 -2px 5px rgb(0 0 0 / 20%); 
+  z-index: 1000; 
+
+  @media(width >= 1110px){
+    display: none;
+  }
+}
+
+.nav-items{
+  display: flex;
+  flex-direction: column;
+  align-content: center;
+  align-items: flex-start;
+  
+  a{
+    all: unset;
+    display: flex;
+    flex-direction: column;
+    align-content: center;
+    align-items: center;
+    width: 60px;
+
+    i{
+      font-size: 1.6rem;
+      color: hsl(0deg 0% 96%);
+    }
+
+    span{
+      color: hsl(0deg 0% 96%);
+    }
+  }
+
+  button{
+    all: unset;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    align-content: center;
+    width: 60px;
+
+    i{
+      font-size: 1.6rem;
+      color: hsl(0deg 0% 96%);
+    }
+
+    span{
+      color: hsl(0deg 0% 96%);
+    }
+  }
+
+
+}
+
+
+

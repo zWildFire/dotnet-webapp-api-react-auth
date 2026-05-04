@@ -1,0 +1,26 @@
+.metrics-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-evenly;
+  padding: 20px 10px;
+  background-color: lightgray;
+  margin-top: 80px;
+  width: calc(100% - 20px);
+  padding-bottom: calc(1rem + 35px);
+
+  .metrics-title {
+    color: hsl(0deg 0% 22%);
+    font-size: 1.8rem;
+    align-self: center;
+    margin-bottom: 1rem;
+    margin-top: 0;
+  }
+
+  .summary-grid{
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+    justify-content: space-evenly;
+    gap: 10px;
+  }
+}

@@ -1,0 +1,29 @@
+.summary-card {
+  display: flex;
+  align-items: center;
+  background: #fff;
+  border-top: 5px solid #ccc;
+  padding: 16px;
+  border-radius: 8px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+  width: 400px;
+
+  .summary-icon {
+    font-size: 24px;
+    margin-right: 16px;
+  }
+
+  .summary-info {
+    h4 {
+      margin: 0;
+      font-size: 16px;
+      color: #333;
+    }
+
+    p {
+      margin: 4px 0 0;
+      font-size: 20px;
+      font-weight: bold;
+    }
+  }
+}
