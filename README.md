@@ -72,7 +72,7 @@ The application follows a typical client-server architecture:
 ![Home Page](docs/images/Homepage.png)
 
 ### Location Page
-![Location Page](docs/images/location.png)
+(docs/images/location.png)
 
 ### Contact page
 ![Contact Page](docs/images/contact.png)
