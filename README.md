@@ -69,13 +69,21 @@ The application follows a typical client-server architecture:
 ## Screenshots
 
 ![Home Page](docs/images/Homepage.png)
+
 ![Location Page](docs/images/location.png)
+
 ![Contact Page](docs/images/contact.png)
+
 ![Login Page](docs/images/login.png)
+
 ![Admin Dashboard](docs/images/admin.png)
+
 ![ASP.NET Identity Tables](docs/images/Tables1.png)
+
 ![ForteRez Tables](docs/images/Tables2.png)
+
 ![Backend schema](docs/images/Backend.png)
+
 ![Frontend schema](docs/images/Frontend.png)
 
 ## Setup Instructions
